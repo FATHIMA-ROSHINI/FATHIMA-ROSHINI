@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:09090b,55:18181b,100:f5c542&height=175&section=header&text=Fathima%20Roshini%20Siyad&fontSize=40&fontColor=ffffff&fontAlignY=38&desc=Freelance%20Developer%20%E2%80%A2%20Web%20%E2%80%A2%20Apps%20%E2%80%A2%20AI%20%26%20ML%20%E2%80%A2%20Robotics%20Hardware&descSize=16&descAlignY=62&descColor=f5c542" width="100%" alt="Fathima Roshini Siyad Header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:09090b,55:18181b,100:f5c542&height=175&section=header&text=Fathima%20Roshini%20Siyad&fontSize=40&fontColor=ffffff&fontAlignY=38&desc=Freelance%20Developer%20%E2%80%A2%20Web%20%E2%80%A2%20Apps%20%E2%80%A2%20AI%2FML%20%E2%80%A2%20Robotics%20Hardware&descSize=16&descAlignY=62&descColor=f5c542" width="100%" alt="Fathima Roshini Siyad Header" />
 
 <!-- Dynamic Role Typing -->
 <a href="https://fathima-roshini.github.io/portfolio/">
