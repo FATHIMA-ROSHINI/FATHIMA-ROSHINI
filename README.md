@@ -29,7 +29,7 @@ I am a **Freelance Full-Stack Developer, AI/ML Engineer, and Robotics & Embedded
 ```yaml
 developer: Fathima Roshini Siyad
 role:      Freelance Web, App, AI/ML & Robotics Hardware Developer
-current:   Full Stack Developer Intern @ Ozmo Innovations
+focus:     3D Web, Cross-Platform Apps, AI/ML & Embedded Hardware
 education: B.Tech in Artificial Intelligence (BMCE, KTU)
 portfolio: https://fathima-roshini.github.io/portfolio/
 contact:   rxzrosh@gmail.com
@@ -180,8 +180,6 @@ status:    Open for Freelance Projects, MVPs & Technical Collaborations
 
 - **Freelance Full-Stack, AI &amp; Robotics Developer** *(2024 – Present)*
   - Building custom 3D websites, full-stack SaaS MVPs, cross-platform Flutter apps, AI/ML copilots, and IoT/robotics hardware prototypes for founders and teams.
-- **Full Stack Developer Intern — Ozmo Innovations, Trivandrum** *(May 2025 – Present)*
-  - Architecting enterprise cross-platform Flutter &amp; Flutter Web modules with REST API integrations for authentication, attendance, leave, payroll, and employee management.
 - **AI &amp; Robotics Intern — STEM Robotics International, Trivandrum** *(June 2024)*
   - Built Python automation reducing calibration time by **40%**, predictive maintenance ML models (**88% accuracy**), and OpenCV obstacle detection pipelines (**95% detection rate**).
 
