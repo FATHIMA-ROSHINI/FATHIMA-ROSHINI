@@ -94,7 +94,7 @@ status:    Open for Freelance Projects, MVPs & Technical Collaborations
     <td width="50%" valign="top">
       <h3>🌹 <a href="https://github.com/FATHIMA-ROSHINI/3Dlumifora">3DLumifora — WebGL Sculpture</a></h3>
       <p>Interactive 3D sparkling rose engineered with Three.js and custom GLSL shaders, featuring dynamic petal-spread physics, orbit camera controls, and particle glitter dynamics.</p>
-      <p><b>Category:</b> Web &amp; 3D Graphics</p>
+      <p><b>Live:</b> <a href="https://fathima-roshini.github.io/3Dlumifora/">fathima-roshini.github.io/3Dlumifora</a></p>
       <p><code>Three.js</code> <code>GLSL Shaders</code> <code>WebGL</code> <code>JavaScript</code></p>
     </td>
   </tr>
